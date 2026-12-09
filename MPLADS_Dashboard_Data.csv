@@ -1,0 +1,6 @@
+Project ID,Project Name,District,MP Name,Work Type,Sanctioned Amount (₹ lakh),Released Amount (₹ lakh),Expenditure (₹ lakh),Progress (%),Status
+DEMO-001,Sample rural road improvement,Davangere,Demo MP,Road,25,15,9,60,In Progress
+DEMO-002,Sample drinking water facility,Shivamogga,Demo MP,Water,18,18,4,25,In Progress
+DEMO-003,Sample community hall,Bengaluru Rural,Demo MP,Community Asset,30,30,30,100,Completed
+DEMO-004,Sample school facility upgrade,Ballari,Demo MP,Education,12,8,1,15,Delayed
+DEMO-005,Sample public health centre repair,Mysuru,Demo MP,Health,20,12,6,50,In Progress
